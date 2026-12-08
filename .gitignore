@@ -1,0 +1,4 @@
+*.csv
+!results/test_metrics.csv
+.venv/
+__pycache__/

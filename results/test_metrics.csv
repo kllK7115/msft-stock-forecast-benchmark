@@ -1,0 +1,4 @@
+model,mae_usd,rmse_usd
+Previous close (baseline),6.7709,9.4572
+Linear regression,6.8397,9.5708
+Random forest,7.3135,10.1052
